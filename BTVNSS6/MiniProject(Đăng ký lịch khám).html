@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký lịch khám</title>
+    <style>
+        body{
+            text-align: center;
+            background-color: rgb(191, 219, 232);
+            font-family: Arial, sans-serif;
+        }
+
+        h1{
+            background-color: #d1fae5;
+            padding: 15px;
+            color: #065f46;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .taskbar{
+            background-color: #e0f2fe;
+            padding:10px;
+        }
+
+        .taskbar a{
+            text-decoration: none;
+            color: #0c4a6e;
+            padding: 8px 14px;
+            margin: 0 5px;
+            transition: 0.3s;
+        }
+
+        .taskbar a:hover{
+            background-color: rgb(137, 174, 234);
+            color: white;
+            border-radius: 4px;
+        }
+
+        input, select {
+            width: 250px;
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #555;
+            transition: 0.25s;
+        }
+
+        input:hover, select:hover {
+            border-color: #2563eb;
+            background-color: #f0f7ff;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.3);
+        }
+
+        .date-field {
+            margin: 15px 0;
+        }
+
+        button{
+            margin-top: 15px;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 6px;
+            background-color: cadetblue;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover{
+            background-color: rgb(67, 112, 113);
+        }
+
+        .end{
+            background-color: #065f46;
+            color:white;
+            text-align: center;
+        }
+        p{
+            color:#222f2b
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Đăng ký lịch khám</h1>
+
+    <nav class="taskbar">
+        <a href="./MiniProject.html">Trang chủ</a>
+        <a href="./Miniproject(Dịch vụ).html">Dịch vụ</a>
+        <a href="./MiniProject(Đăng ký lịch khám).html">Đăng ký lịch khám</a>
+    </nav>
+
+    <p>Họ và tên</p>
+    <input type="text" placeholder="Họ và tên">
+
+    <p>Email</p>
+    <input type="email" placeholder="example@gmail.com">
+
+    <p>Số điện thoại</p>
+    <input type="number">
+
+    <p>Chọn dịch vụ</p>
+    <select name="service">
+        <option>Khám răng tổng quát</option>
+        <option>Lấy cao răng</option>
+        <option>Tẩy trắng răng</option>
+        <option>Niềng răng</option>
+    </select>
+
+    <div class="date-field">
+        <p>Ngày khám</p>
+        <input type="date">
+    </div>
+
+    <p>Ghi chú thêm</p>
+    <input type="text" placeholder="Yêu cầu thêm...">
+
+    <br><br>
+    <button>Gửi đăng ký</button>
+    <br>
+    <footer class ="end">
+        &copy 2026 Nha Khoa Chăm Sóc Nụ Cười Việt<br>
+        Địa chỉ : 123 Đường Nụ Cười - Hotline: 0900 000 000
+    </footer>
+</body>
+</html>
